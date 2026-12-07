@@ -2,3 +2,4 @@
 
 Notes from pair sessions.
 - Session 1
+- Session 2
