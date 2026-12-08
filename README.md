@@ -22,3 +22,4 @@ Notes from pair sessions.
 - Session 19
 - Session 20
 - Session 21
+- Session 22
