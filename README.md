@@ -6,3 +6,4 @@ Notes from pair sessions.
 - Session 3
 - Session 4
 - Session 5
+- Session 6
