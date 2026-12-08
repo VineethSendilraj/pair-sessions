@@ -7,3 +7,4 @@ Notes from pair sessions.
 - Session 4
 - Session 5
 - Session 6
+- Session 7
