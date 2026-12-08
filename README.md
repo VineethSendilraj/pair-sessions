@@ -8,3 +8,4 @@ Notes from pair sessions.
 - Session 5
 - Session 6
 - Session 7
+- Session 8
