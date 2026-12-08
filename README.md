@@ -19,3 +19,4 @@ Notes from pair sessions.
 - Session 16
 - Session 17
 - Session 18
+- Session 19
